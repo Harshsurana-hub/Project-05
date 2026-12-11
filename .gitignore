@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Vector DB runtime artifacts & generated sample PDF (auto-generated on run)
+chroma_db/
+data/*.pdf
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
